@@ -1,31 +1,20 @@
 {
- "generated_at": "2026-12-16T12:53:44+09:00",
+ "generated_at": "2026-12-17T00:14:10+09:00",
  "timezone": "Asia/Seoul",
  "current": {
-  "status": "unknown",
-  "label": "확인 불가",
-  "checked_at": "2026-12-16T12:53:23+09:00",
-  "website_ok": false,
+  "status": "closed",
+  "label": "운항 시간 외",
+  "checked_at": "2026-12-17T00:14:06+09:00",
+  "website_ok": true,
   "note": null,
   "matched_keywords": [],
-  "reason": "TimeoutError: The read operation timed out"
+  "reason": null
  },
  "uptime": {
   "d30": 100.0,
   "d90": 100.0
  },
  "days": [
-  {
-   "date": "2026-09-18",
-   "status": "operational",
-   "suspended_minutes": 0,
-   "partial_minutes": 0,
-   "measured_checks": 4,
-   "unknown_checks": 0,
-   "service_minutes": 960,
-   "website_status": "operational",
-   "notes": []
-  },
   {
    "date": "2026-09-19",
    "status": "operational",
@@ -1003,6 +992,17 @@
    "unknown_checks": 1,
    "service_minutes": 960,
    "website_status": "outage",
+   "notes": []
+  },
+  {
+   "date": "2026-12-17",
+   "status": "no-data",
+   "suspended_minutes": 0,
+   "partial_minutes": 0,
+   "measured_checks": 0,
+   "unknown_checks": 0,
+   "service_minutes": 960,
+   "website_status": "operational",
    "notes": []
   }
  ],
