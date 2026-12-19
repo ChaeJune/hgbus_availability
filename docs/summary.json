@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T06:00:12+09:00",
+ "generated_at": "2026-12-19T09:21:58+09:00",
  "timezone": "Asia/Seoul",
  "current": {
   "status": "closed",
   "label": "운항 시간 외",
-  "checked_at": "2026-12-19T06:00:09+09:00",
+  "checked_at": "2026-12-19T09:21:56+09:00",
   "website_ok": true,
   "note": null,
   "matched_keywords": [],
