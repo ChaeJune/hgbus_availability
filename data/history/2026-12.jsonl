@@ -68,3 +68,4 @@
 {"ts": "2026-12-25T11:37:04+09:00", "source": "website", "in_service_hours": true, "http_status": 200, "latency_ms": 1814, "website_ok": true, "service_status": "operational"}
 {"ts": "2026-12-25T18:32:51+09:00", "source": "website", "in_service_hours": true, "http_status": 200, "latency_ms": 2538, "website_ok": true, "service_status": "operational"}
 {"ts": "2026-12-26T01:52:37+09:00", "source": "website", "in_service_hours": false, "http_status": 200, "latency_ms": 2556, "website_ok": true, "service_status": "closed"}
+{"ts": "2026-12-26T06:53:35+09:00", "source": "website", "in_service_hours": false, "http_status": 200, "latency_ms": 2387, "website_ok": true, "service_status": "closed"}
