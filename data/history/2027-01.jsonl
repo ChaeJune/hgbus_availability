@@ -2,3 +2,4 @@
 {"ts": "2027-01-01T11:01:38+09:00", "source": "website", "in_service_hours": true, "http_status": 200, "latency_ms": 3151, "website_ok": true, "service_status": "operational"}
 {"ts": "2027-01-01T18:50:49+09:00", "source": "website", "in_service_hours": true, "http_status": 200, "latency_ms": 2803, "website_ok": true, "service_status": "operational"}
 {"ts": "2027-01-02T03:01:00+09:00", "source": "website", "in_service_hours": false, "http_status": 200, "latency_ms": 3130, "website_ok": true, "service_status": "closed"}
+{"ts": "2027-01-02T08:44:58+09:00", "source": "website", "in_service_hours": false, "http_status": 200, "latency_ms": 2698, "website_ok": true, "service_status": "closed"}
